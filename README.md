@@ -1,6 +1,6 @@
 |       |                                   |
 | ----- | --------------------------------- |
-| Nama  | Muhammad Din Al Ayubi (312210293) |
+| Nama  | Ahmad Yuda Ramadhan (31221650) |
 | Kelas | TI.22.A.SE.1                      |
 | Tugas | UTS Kecerdasan Buatan             |
 
